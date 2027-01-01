@@ -501,7 +501,17 @@ long long my_lcm(long long a, long long b) {
         type: 'card',
         children: [
           { type: 'h2', text: '3. Tư duy tối ưu từ O(n) xuống O(√n)' },
-          { type: 'p', html: 'Khi <code>n</code> lên tới <code>10<sup>12</sup></code>, vòng lặp <code>for (i = 1; i &lt;= n; i++)</code> sẽ bị TLE vì 1 giây máy tính chỉ chạy khoảng <code>10<sup>8</sup></code> phép toán. Luôn nghĩ tới việc duyệt đến <code>i * i &lt;= n</code> hoặc tìm công thức toán học đóng!' }
+          { type: 'p', html: 'Khi <code>n</code> lên tới <code>10<sup>12</sup></code>, vòng lặp <code>for (i = 1; i &lt;= n; i++)</code> sẽ bị TLE vì 1 giây máy tính chỉ chạy khoảng <code>10<sup>8</sup></code> phép toán. Luôn nghĩ tới việc duyệt đến <code>i * i &lt;= n</code> hoặc tìm công thức toán học đóng!' },
+          {
+            type: 'ul',
+            items: [
+              '<strong>Tổng các ước của <code>n ≤ 10<sup>12</sup></code> (Bài #17):</strong> duyệt <code>i ≤ √n</code>, cộng cả <code>i</code> và <code>n / i</code>.',
+              '<strong>Đếm số dư theo modulo (Bài #428):</strong> thay vì thử mọi cặp <code>(i, j)</code> trong <code>O(n²)</code>, gom các số theo <code>x % 3</code> rồi cộng tổ hợp.',
+              '<strong>Số cách viết <code>n</code> thành tổng số nguyên dương liên tiếp (Bài #75):</strong> bằng <em>(số ước lẻ của <code>n</code>) − 1</em>.',
+              '<strong>Mã hóa xâu ngắn (Bài #693):</strong> xâu chữ thường dài ≤ 5 có thể đổi sang số nguyên hệ cơ số 27 (<code>27<sup>5</sup> ≈ 1.4×10<sup>7</sup></code>) để tra cứu <code>O(1)</code> bằng mảng bit!',
+              '<strong>Cộng hàng nghìn tỉ ngày (Bài #531):</strong> đổi ngày lịch Gregory sang số thứ tự ngày kể từ mốc 1970-01-01, cộng <code>x</code>, rồi đổi ngược lại trong <code>O(1)</code>.'
+            ]
+          }
         ]
       }
     ]
